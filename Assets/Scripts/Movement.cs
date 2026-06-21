@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Movement : MonoBehaviour
 {
@@ -10,8 +11,14 @@ public class Movement : MonoBehaviour
     public static bool isJumping = false;
     public static bool jump = false;
     public GameObject pCamera;
+    public GameObject pCanvas;
 
     bool isGrounded = false;
+    bool isBigJump = false;
+    bool isCheckPoint = false;
+    bool isDoor = false;
+
+    Vector3 checkPoint = Vector3.zero;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,7 +33,22 @@ public class Movement : MonoBehaviour
         if (rb != null)
         {
             animator.SetBool("isRun", isRun);
+            animator.SetBool("isJumping", isJumping);
+            // animator.SetBool("Jump", jump);
             Move();
+
+            if (isCheckPoint)
+            {
+                checkPoint = rb.transform.position;
+                Debug.Log($"Сохранен чекпоинт");
+            }
+
+            if (isDoor)
+            {
+                // Переход на следующий уровень
+                Debug.Log($"Тут надо перейти на следующий уровень");
+                Invoke(nameof(LoadMenu), 1.5f);
+            }
         }
     }
 
@@ -38,11 +60,13 @@ public class Movement : MonoBehaviour
             if (Input.GetKey(KeyCode.D))
             {
                 rb.transform.localScale = new Vector3(1f, 1f, 1f);
+                pCanvas.transform.localScale = new Vector3(1f, 1f, 1f);
                 rb.transform.position += Vector3.right * speed * Time.deltaTime;
             }
             if (Input.GetKey(KeyCode.A))
             {
                 rb.transform.localScale = new Vector3(-1f, 1f, 1f);
+                pCanvas.transform.localScale = new Vector3(1f, 1f, 1f);
                 rb.transform.position += Vector3.left * speed * Time.deltaTime;
             }
         }
@@ -60,14 +84,18 @@ public class Movement : MonoBehaviour
             isJumping = false;
         }
 
-        if (Input.GetKeyUp(KeyCode.Space))
+        if (isGrounded)
         {
-            jump = true;
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, 10f);
-        }
-        else
-        {
-            jump = false;
+            if (Input.GetKeyUp(KeyCode.Space))
+            {
+                jump = true;
+                float force = isBigJump ? 15f : 8f;
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, force);
+            }
+            else
+            {
+                jump = false;
+            }
         }
     }
 
@@ -77,13 +105,50 @@ public class Movement : MonoBehaviour
         {
             isGrounded = true;
         }
+
+        if (collision.gameObject.CompareTag("JumpPlate"))
+        {
+            isBigJump = true;
+            isGrounded = true;
+        }
+
+        if (collision.gameObject.CompareTag("CheckPoint"))
+        {
+            isCheckPoint = true;
+        }
+
+        if (collision.gameObject.CompareTag("Door"))
+        {
+            isDoor = true;
+        }
     }
 
     private void OnCollisionExit2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Ground"))
+        if (collision.gameObject.CompareTag("Ground") && !collision.gameObject.CompareTag("JumpPlate"))
         {
             isGrounded = false;
         }
+
+        if (collision.gameObject.CompareTag("JumpPlate"))
+        {
+            isBigJump = false;
+            isGrounded = false;
+        }
+
+        if (collision.gameObject.CompareTag("CheckPoint"))
+        {
+            isCheckPoint = false;
+        }
+
+        if (collision.gameObject.CompareTag("Door"))
+        {
+            isDoor = false;
+        }
+    }
+
+    void LoadMenu()
+    {
+        SceneManager.LoadScene(0);
     }
 }

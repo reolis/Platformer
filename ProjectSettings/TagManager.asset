@@ -5,6 +5,10 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ground
+  - JumpPlate
+  - CheckPoint
+  - Door
+  - OneBattery
   layers:
   - Default
   - TransparentFX
