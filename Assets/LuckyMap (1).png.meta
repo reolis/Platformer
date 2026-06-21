@@ -1,0 +1,4511 @@
+fileFormatVersion: 2
+guid: 395a2350dc67c234b90423aed4b73ff3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5374377087141318350
+    second: LuckyMap (1)_0
+  - first:
+      213: -6780834150322619823
+    second: LuckyMap (1)_1
+  - first:
+      213: 2907319835109967183
+    second: LuckyMap (1)_2
+  - first:
+      213: -408423884477571824
+    second: LuckyMap (1)_3
+  - first:
+      213: 4800829699239283189
+    second: LuckyMap (1)_4
+  - first:
+      213: 7575702414516387745
+    second: LuckyMap (1)_5
+  - first:
+      213: 3139256893592732377
+    second: LuckyMap (1)_6
+  - first:
+      213: -849342841330201271
+    second: LuckyMap (1)_7
+  - first:
+      213: 6218402085925495720
+    second: LuckyMap (1)_8
+  - first:
+      213: -4029356035919609677
+    second: LuckyMap (1)_9
+  - first:
+      213: 3167272820765440679
+    second: LuckyMap (1)_10
+  - first:
+      213: -954166088909703476
+    second: LuckyMap (1)_11
+  - first:
+      213: -6449894587442876475
+    second: LuckyMap (1)_12
+  - first:
+      213: -831797095674954225
+    second: LuckyMap (1)_13
+  - first:
+      213: 1468842778300819036
+    second: LuckyMap (1)_14
+  - first:
+      213: -7066888969373857856
+    second: LuckyMap (1)_15
+  - first:
+      213: -5155049686934658615
+    second: LuckyMap (1)_16
+  - first:
+      213: 6463559783825318924
+    second: LuckyMap (1)_17
+  - first:
+      213: -3151391776606006059
+    second: LuckyMap (1)_18
+  - first:
+      213: -6656159020142318356
+    second: LuckyMap (1)_19
+  - first:
+      213: 600618638134292984
+    second: LuckyMap (1)_20
+  - first:
+      213: -1708159290992094802
+    second: LuckyMap (1)_21
+  - first:
+      213: -3839685658265624109
+    second: LuckyMap (1)_22
+  - first:
+      213: -9168893293250654055
+    second: LuckyMap (1)_23
+  - first:
+      213: 3420287322565864009
+    second: LuckyMap (1)_24
+  - first:
+      213: -1944346725623306790
+    second: LuckyMap (1)_25
+  - first:
+      213: -4955193838905667729
+    second: LuckyMap (1)_26
+  - first:
+      213: -5814769334567629245
+    second: LuckyMap (1)_27
+  - first:
+      213: 8154653883319545787
+    second: LuckyMap (1)_28
+  - first:
+      213: 1755463208838425142
+    second: LuckyMap (1)_29
+  - first:
+      213: 7666762399549794243
+    second: LuckyMap (1)_30
+  - first:
+      213: 4169071913603351056
+    second: LuckyMap (1)_31
+  - first:
+      213: 1454703417797928463
+    second: LuckyMap (1)_32
+  - first:
+      213: -5689124456512509027
+    second: LuckyMap (1)_33
+  - first:
+      213: 1061551527355175507
+    second: LuckyMap (1)_34
+  - first:
+      213: -6552333281303022966
+    second: LuckyMap (1)_35
+  - first:
+      213: -960233868607531051
+    second: LuckyMap (1)_36
+  - first:
+      213: 3007525726039223058
+    second: LuckyMap (1)_37
+  - first:
+      213: 7751542070077022698
+    second: LuckyMap (1)_38
+  - first:
+      213: -592013144092509271
+    second: LuckyMap (1)_39
+  - first:
+      213: -8418035553272781770
+    second: LuckyMap (1)_40
+  - first:
+      213: 6110979833439285048
+    second: LuckyMap (1)_41
+  - first:
+      213: 8155410917435978901
+    second: LuckyMap (1)_42
+  - first:
+      213: -6002467012672378792
+    second: LuckyMap (1)_43
+  - first:
+      213: -4635381645584497684
+    second: LuckyMap (1)_44
+  - first:
+      213: -5062335129881785404
+    second: LuckyMap (1)_45
+  - first:
+      213: -5731776650935392500
+    second: LuckyMap (1)_46
+  - first:
+      213: -3087765405776997150
+    second: LuckyMap (1)_47
+  - first:
+      213: 3307801552715624168
+    second: LuckyMap (1)_48
+  - first:
+      213: 7605280946783012414
+    second: LuckyMap (1)_49
+  - first:
+      213: 8727174541996709188
+    second: LuckyMap (1)_50
+  - first:
+      213: -3842523981923744643
+    second: LuckyMap (1)_51
+  - first:
+      213: -3920809722664364315
+    second: LuckyMap (1)_52
+  - first:
+      213: 2890335801944691599
+    second: LuckyMap (1)_53
+  - first:
+      213: 2132421340005645000
+    second: LuckyMap (1)_54
+  - first:
+      213: 2782178466194278651
+    second: LuckyMap (1)_55
+  - first:
+      213: 6036140513147377720
+    second: LuckyMap (1)_56
+  - first:
+      213: 8606003423248244961
+    second: LuckyMap (1)_57
+  - first:
+      213: 7892110446952275932
+    second: LuckyMap (1)_58
+  - first:
+      213: 9168827343111415148
+    second: LuckyMap (1)_59
+  - first:
+      213: 571594586765754495
+    second: LuckyMap (1)_60
+  - first:
+      213: 3823340220512532909
+    second: LuckyMap (1)_61
+  - first:
+      213: -6226748707643447867
+    second: LuckyMap (1)_62
+  - first:
+      213: -4059735236415694198
+    second: LuckyMap (1)_63
+  - first:
+      213: -4746465590298938172
+    second: LuckyMap (1)_64
+  - first:
+      213: 8565019567705942263
+    second: LuckyMap (1)_65
+  - first:
+      213: 4758550698297968998
+    second: LuckyMap (1)_66
+  - first:
+      213: -4312398691063590808
+    second: LuckyMap (1)_67
+  - first:
+      213: -7656373568211558829
+    second: LuckyMap (1)_68
+  - first:
+      213: 25212639200556947
+    second: LuckyMap (1)_69
+  - first:
+      213: -5938629271996236565
+    second: LuckyMap (1)_70
+  - first:
+      213: -9170986072645093373
+    second: LuckyMap (1)_71
+  - first:
+      213: -5586175619761960200
+    second: LuckyMap (1)_72
+  - first:
+      213: -629509142999125881
+    second: LuckyMap (1)_73
+  - first:
+      213: -5710838313106591766
+    second: LuckyMap (1)_74
+  - first:
+      213: -4379540559458242621
+    second: LuckyMap (1)_75
+  - first:
+      213: -1650571138944738778
+    second: LuckyMap (1)_76
+  - first:
+      213: -4463605494363081479
+    second: LuckyMap (1)_77
+  - first:
+      213: 4501239904964602480
+    second: LuckyMap (1)_78
+  - first:
+      213: 3511656757577144930
+    second: LuckyMap (1)_79
+  - first:
+      213: 7654059383123962284
+    second: LuckyMap (1)_80
+  - first:
+      213: 4485429606154873215
+    second: LuckyMap (1)_81
+  - first:
+      213: 2067343449019483323
+    second: LuckyMap (1)_82
+  - first:
+      213: -3846401441499703962
+    second: LuckyMap (1)_83
+  - first:
+      213: 2235584534949948464
+    second: LuckyMap (1)_84
+  - first:
+      213: -2078393989233437804
+    second: LuckyMap (1)_85
+  - first:
+      213: -625371297047824714
+    second: LuckyMap (1)_86
+  - first:
+      213: 7920323917231867349
+    second: LuckyMap (1)_87
+  - first:
+      213: -7786492142537059634
+    second: LuckyMap (1)_88
+  - first:
+      213: 2086584292517624552
+    second: LuckyMap (1)_89
+  - first:
+      213: -1477990211141855718
+    second: LuckyMap (1)_90
+  - first:
+      213: -5149253964929302754
+    second: LuckyMap (1)_91
+  - first:
+      213: 1779695146085688905
+    second: LuckyMap (1)_92
+  - first:
+      213: -3846605083668150025
+    second: LuckyMap (1)_93
+  - first:
+      213: -152875857014406368
+    second: LuckyMap (1)_94
+  - first:
+      213: -3413209588413504315
+    second: LuckyMap (1)_95
+  - first:
+      213: -3403954274463436908
+    second: LuckyMap (1)_96
+  - first:
+      213: -2307006616753814220
+    second: LuckyMap (1)_97
+  - first:
+      213: 968647788535726262
+    second: LuckyMap (1)_98
+  - first:
+      213: -968759866847927494
+    second: LuckyMap (1)_99
+  - first:
+      213: -805948369796873013
+    second: LuckyMap (1)_100
+  - first:
+      213: 8204628716863267377
+    second: LuckyMap (1)_101
+  - first:
+      213: 89821345276339003
+    second: LuckyMap (1)_102
+  - first:
+      213: 3002236455550382788
+    second: LuckyMap (1)_103
+  - first:
+      213: -8413863139877492135
+    second: LuckyMap (1)_104
+  - first:
+      213: -8160692319108574546
+    second: LuckyMap (1)_105
+  - first:
+      213: -6553513318182430464
+    second: LuckyMap (1)_106
+  - first:
+      213: 6852878173296631735
+    second: LuckyMap (1)_107
+  - first:
+      213: -6694103323072071113
+    second: LuckyMap (1)_108
+  - first:
+      213: -4426353648576808273
+    second: LuckyMap (1)_109
+  - first:
+      213: -8997202847201823902
+    second: LuckyMap (1)_110
+  - first:
+      213: 3293015505373038092
+    second: LuckyMap (1)_111
+  - first:
+      213: -4074629754124140285
+    second: LuckyMap (1)_112
+  - first:
+      213: -6948710693243719118
+    second: LuckyMap (1)_113
+  - first:
+      213: -966230449187174648
+    second: LuckyMap (1)_114
+  - first:
+      213: 4430992229302678895
+    second: LuckyMap (1)_115
+  - first:
+      213: -5134425531592756255
+    second: LuckyMap (1)_116
+  - first:
+      213: 842261872472537766
+    second: LuckyMap (1)_117
+  - first:
+      213: -5361479355040251035
+    second: LuckyMap (1)_118
+  - first:
+      213: 3913081156821107979
+    second: LuckyMap (1)_119
+  - first:
+      213: 6089529401074876121
+    second: LuckyMap (1)_120
+  - first:
+      213: -8774553787860549183
+    second: LuckyMap (1)_121
+  - first:
+      213: -629938110317814070
+    second: LuckyMap (1)_122
+  - first:
+      213: 4126411535968448976
+    second: LuckyMap (1)_123
+  - first:
+      213: -2471389381852480072
+    second: LuckyMap (1)_124
+  - first:
+      213: -2624623179184801759
+    second: LuckyMap (1)_125
+  - first:
+      213: -8305720315502543821
+    second: LuckyMap (1)_126
+  - first:
+      213: 6162345162136428125
+    second: LuckyMap (1)_127
+  - first:
+      213: 273875963108026802
+    second: LuckyMap (1)_128
+  - first:
+      213: -728691094657104438
+    second: LuckyMap (1)_129
+  - first:
+      213: 8391154533717244988
+    second: LuckyMap (1)_130
+  - first:
+      213: -3429607507988363600
+    second: LuckyMap (1)_131
+  - first:
+      213: -8761253445660873477
+    second: LuckyMap (1)_132
+  - first:
+      213: -4072729143752887124
+    second: LuckyMap (1)_133
+  - first:
+      213: 1597276508458386821
+    second: LuckyMap (1)_134
+  - first:
+      213: -8085231376038438166
+    second: LuckyMap (1)_135
+  - first:
+      213: 2822016633335841324
+    second: LuckyMap (1)_136
+  - first:
+      213: 146461084465176748
+    second: LuckyMap (1)_137
+  - first:
+      213: -2711772800125554835
+    second: LuckyMap (1)_138
+  - first:
+      213: -974186784831135774
+    second: LuckyMap (1)_139
+  - first:
+      213: 2614206983590178899
+    second: LuckyMap (1)_140
+  - first:
+      213: -1678455709511643379
+    second: LuckyMap (1)_141
+  - first:
+      213: 2531389721679902837
+    second: LuckyMap (1)_142
+  - first:
+      213: -1404585621228854481
+    second: LuckyMap (1)_143
+  - first:
+      213: -4196907898275593225
+    second: LuckyMap (1)_144
+  - first:
+      213: -6032052597487633185
+    second: LuckyMap (1)_145
+  - first:
+      213: 3014519247689883656
+    second: LuckyMap (1)_146
+  - first:
+      213: 5323203333162065595
+    second: LuckyMap (1)_147
+  - first:
+      213: 7356909589587084811
+    second: LuckyMap (1)_148
+  - first:
+      213: -302630548547289094
+    second: LuckyMap (1)_149
+  - first:
+      213: 954384340544287720
+    second: LuckyMap (1)_150
+  - first:
+      213: -8696321609764673672
+    second: LuckyMap (1)_151
+  - first:
+      213: 6311129383933519656
+    second: LuckyMap (1)_152
+  - first:
+      213: 7244710207148828078
+    second: LuckyMap (1)_153
+  - first:
+      213: 2767952638560260830
+    second: LuckyMap (1)_154
+  - first:
+      213: -5855948148009318223
+    second: LuckyMap (1)_155
+  - first:
+      213: 3987565805331818049
+    second: LuckyMap (1)_156
+  - first:
+      213: 2369966240038627274
+    second: LuckyMap (1)_157
+  - first:
+      213: -8052427934524187142
+    second: LuckyMap (1)_158
+  - first:
+      213: 3145812978812621579
+    second: LuckyMap (1)_159
+  - first:
+      213: -1538121987757177800
+    second: LuckyMap (1)_160
+  - first:
+      213: 4433496551376137381
+    second: LuckyMap (1)_161
+  - first:
+      213: 2175794464822051868
+    second: LuckyMap (1)_162
+  - first:
+      213: 8166116309838819437
+    second: LuckyMap (1)_163
+  - first:
+      213: 3328166217420098707
+    second: LuckyMap (1)_164
+  - first:
+      213: 4386547569162099210
+    second: LuckyMap (1)_165
+  - first:
+      213: 289472586088998077
+    second: LuckyMap (1)_166
+  - first:
+      213: -7050753179488799343
+    second: LuckyMap (1)_167
+  - first:
+      213: 4298570551006436053
+    second: LuckyMap (1)_168
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LuckyMap (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 865
+        width: 71
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece8e007c7f959a40800000000000000
+      internalID: 5374377087141318350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 867
+        width: 64
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15abe254443a5e1a0800000000000000
+      internalID: -6780834150322619823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 895
+        width: 72
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f454d248cffd85820800000000000000
+      internalID: 2907319835109967183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 865
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ddde714acf45af0800000000000000
+      internalID: -408423884477571824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_4
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 865
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f98d42fc29ff9240800000000000000
+      internalID: 4800829699239283189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_5
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 865
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af715d453d422960800000000000000
+      internalID: 7575702414516387745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_6
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 897
+        width: 72
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d28a412381e09b20800000000000000
+      internalID: 3139256893592732377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_7
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 865
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d0ef19f278634f0800000000000000
+      internalID: -849342841330201271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_8
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 865
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3232a20c33c4650800000000000000
+      internalID: 6218402085925495720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_9
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 865
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b08f65a80ad418c0800000000000000
+      internalID: -4029356035919609677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_10
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 865
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa397c79d964fb20800000000000000
+      internalID: 3167272820765440679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_11
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 865
+        width: 72
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc630dd5ffe12c2f0800000000000000
+      internalID: -954166088909703476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_12
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 789
+        width: 50
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfa0c4bb0f5d76a0800000000000000
+      internalID: -6449894587442876475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 793
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0eb713d2fcd474f0800000000000000
+      internalID: -831797095674954225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_14
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 795
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56a48f79b0626410800000000000000
+      internalID: 1468842778300819036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_15
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 823
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c74851aced5ded90800000000000000
+      internalID: -7066888969373857856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_16
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 793
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c165c25f959578b0800000000000000
+      internalID: -5155049686934658615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_17
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 793
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04a863c06d23b950800000000000000
+      internalID: 6463559783825318924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_18
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 793
+        width: 18
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4df4f30e10444d0800000000000000
+      internalID: -3151391776606006059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_19
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 793
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceca7e313a290a3a0800000000000000
+      internalID: -6656159020142318356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_20
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 793
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1397b1873d55800800000000000000
+      internalID: 600618638134292984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_21
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 793
+        width: 72
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea112a0dc266b48e0800000000000000
+      internalID: -1708159290992094802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_22
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 793
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d16ae1cc32b6bac0800000000000000
+      internalID: -3839685658265624109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_23
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 793
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9905550f02c81c080800000000000000
+      internalID: -9168893293250654055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 721
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a6f4bc23d477f20800000000000000
+      internalID: 3420287322565864009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_25
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 751
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5670364fa4405e0800000000000000
+      internalID: -1944346725623306790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_26
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 793
+        width: 72
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fc2de057d9b3bb0800000000000000
+      internalID: -4955193838905667729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_27
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 721
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e0342291acd4fa0800000000000000
+      internalID: -5814769334567629245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_28
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 721
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf658d60862b2170800000000000000
+      internalID: 8154653883319545787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_29
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 721
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ae413dc78ac5810800000000000000
+      internalID: 1755463208838425142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_30
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 721
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7ac7a38cfc56a60800000000000000
+      internalID: 7666762399549794243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_31
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 721
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012c26511d48bd930800000000000000
+      internalID: 4169071913603351056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_32
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 721
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0664671d05203410800000000000000
+      internalID: 1454703417797928463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_33
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 721
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ba596f27b2c01b0800000000000000
+      internalID: -5689124456512509027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_34
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 721
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35257c26d736bbe00800000000000000
+      internalID: 1061551527355175507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_35
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 723
+        width: 30
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82b6fda89f6115a0800000000000000
+      internalID: -6552333281303022966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_36
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 721
+        width: 72
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7595052609ca2f0800000000000000
+      internalID: -960233868607531051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_37
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 763
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21baa6996b0ecb920800000000000000
+      internalID: 3007525726039223058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 649
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1ef6c7172039b60800000000000000
+      internalID: 7751542070077022698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_39
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 651
+        width: 30
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abf00c9e2fb8c7f0800000000000000
+      internalID: -592013144092509271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_40
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 649
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6342194d3412d2b80800000000000000
+      internalID: -8418035553272781770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_41
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 649
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f69b9f7cf8ec450800000000000000
+      internalID: 6110979833439285048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_42
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 649
+        width: 66
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5943d1b2507dd2170800000000000000
+      internalID: 8155410917435978901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_43
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 678
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858a9aded04f2bca0800000000000000
+      internalID: -6002467012672378792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_44
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 649
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce30290e3f0dbafb0800000000000000
+      internalID: -4635381645584497684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 649
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb4a615509feb9b0800000000000000
+      internalID: -5062335129881785404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_46
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 679
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c072e151183a470b0800000000000000
+      internalID: -5731776650935392500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_47
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 649
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e41cee19bd0625d0800000000000000
+      internalID: -3087765405776997150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_48
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 678
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eea9199cfba7ed20800000000000000
+      internalID: 3307801552715624168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_49
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 649
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e364c020ab26b8960800000000000000
+      internalID: 7605280946783012414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 577
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445db84e1072d1970800000000000000
+      internalID: 8727174541996709188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_51
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 577
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7404880ccc9caac0800000000000000
+      internalID: -3842523981923744643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_52
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 577
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e651b0a45c7699c0800000000000000
+      internalID: -3920809722664364315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_53
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 577
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83d18429198c1820800000000000000
+      internalID: 2890335801944691599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_54
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 577
+        width: 66
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cabf7229e1e79d10800000000000000
+      internalID: 2132421340005645000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_55
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 606
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8404b03984c9620800000000000000
+      internalID: 2782178466194278651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_56
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 577
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8385e7cd0dda4c350800000000000000
+      internalID: 6036140513147377720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_57
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 577
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0e182548aae6770800000000000000
+      internalID: 8606003423248244961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_58
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 607
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf5db623a8668d60800000000000000
+      internalID: 7892110446952275932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_59
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 577
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c656b09d3e73e3f70800000000000000
+      internalID: 9168827343111415148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_60
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 606
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7085bb8f36bee700800000000000000
+      internalID: 571594586765754495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_61
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 577
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9fc137cab3f0530800000000000000
+      internalID: 3823340220512532909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 505
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c52a478a052699a0800000000000000
+      internalID: -6226748707643447867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_63
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 505
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a5e47df4ce8a7c0800000000000000
+      internalID: -4059735236415694198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_64
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 505
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4fd9781ba212eb0800000000000000
+      internalID: -4746465590298938172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_65
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 505
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8e16bdaef0dd670800000000000000
+      internalID: 8565019567705942263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_66
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 505
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669ccb1f5a4c90240800000000000000
+      internalID: 4758550698297968998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_67
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 534
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8609b411d384724c0800000000000000
+      internalID: -4312398691063590808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_68
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 505
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e5f0f0ec81fb590800000000000000
+      internalID: -7656373568211558829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_69
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 505
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397366303c2995000800000000000000
+      internalID: 25212639200556947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_70
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 535
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec7ded2420c59da0800000000000000
+      internalID: -5938629271996236565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_71
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 505
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3083fe3c1cc1ab080800000000000000
+      internalID: -9170986072645093373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_72
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 534
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa0423eedae972b0800000000000000
+      internalID: -5586175619761960200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_73
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 535
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7803dac05c88347f0800000000000000
+      internalID: -629509142999125881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_74
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef2791cfc60fb0b0800000000000000
+      internalID: -5710838313106591766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_75
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 433
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf6312a01fb833c0800000000000000
+      internalID: -4379540559458242621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_76
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 433
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62adfa25b4ef719e0800000000000000
+      internalID: -1650571138944738778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_77
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 462
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4b10bb3761e02c0800000000000000
+      internalID: -4463605494363081479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_78
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 433
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a6a3058dd977e30800000000000000
+      internalID: 4501239904964602480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_79
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 462
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a5c782739ebb030800000000000000
+      internalID: 3511656757577144930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_80
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 433
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca969dcb47ea83a60800000000000000
+      internalID: 7654059383123962284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_81
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 433
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79a1e346727f3e30800000000000000
+      internalID: 4485429606154873215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_82
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 463
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb48983e9eda0bc10800000000000000
+      internalID: 2067343449019483323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_83
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 433
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6651cdf9446de9ac0800000000000000
+      internalID: -3846401441499703962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_84
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 462
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c6c073a44660f10800000000000000
+      internalID: 2235584534949948464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_85
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 433
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4931f68bdaf0823e0800000000000000
+      internalID: -2078393989233437804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 361
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b63db26e1c3257f0800000000000000
+      internalID: -625371297047824714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_87
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5c2a893a4aaed60800000000000000
+      internalID: 7920323917231867349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_88
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec255b5a6a2d0f390800000000000000
+      internalID: -7786492142537059634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_89
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 390
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea3c6ddb5905fc10800000000000000
+      internalID: 2086584292517624552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_90
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a169263dbbf1d7be0800000000000000
+      internalID: -1477990211141855718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_91
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ffd120dcc2a88b0800000000000000
+      internalID: -5149253964929302754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_92
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946acee5e4fb2b810800000000000000
+      internalID: 1779695146085688905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_93
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f88fbc7e0d1e9ac0800000000000000
+      internalID: -3846605083668150025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_94
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0234cefc730e0edf0800000000000000
+      internalID: -152875857014406368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_95
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4e7aa96f7d1a0d0800000000000000
+      internalID: -3413209588413504315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_96
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f2fee4f99b2c0d0800000000000000
+      internalID: -3403954274463436908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_97
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 361
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435c9e184bddbffd0800000000000000
+      internalID: -2307006616753814220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_98
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 289
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0c3241804517d00800000000000000
+      internalID: 968647788535726262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_99
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33efd7a8064e82f0800000000000000
+      internalID: -968759866847927494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_100
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4c3fe4a32b0d4f0800000000000000
+      internalID: -805948369796873013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_101
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 318
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132aa961952bcd170800000000000000
+      internalID: 8204628716863267377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_102
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33a172a90c1f3100800000000000000
+      internalID: 89821345276339003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_103
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2fec856261aa920800000000000000
+      internalID: 3002236455550382788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_104
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 289
+        width: 72
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a69d68d04fb3b80800000000000000
+      internalID: -8413863139877492135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_105
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2564ea2956fbe80800000000000000
+      internalID: -8160692319108574546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_106
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009d1feeb5e3d05a0800000000000000
+      internalID: -6553513318182430464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_107
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf9f58f3605a1f50800000000000000
+      internalID: 6852878173296631735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_108
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73af68a9e74c913a0800000000000000
+      internalID: -6694103323072071113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_109
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 289
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa3356fece6292c0800000000000000
+      internalID: -4426353648576808273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263f6600ea3832380800000000000000
+      internalID: -8997202847201823902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_111
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 217
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c060d9da72423bd20800000000000000
+      internalID: 3293015505373038092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_112
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 217
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3018132b3d10477c0800000000000000
+      internalID: -4074629754124140285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_113
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 246
+        width: 72
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232ff3ab078319f90800000000000000
+      internalID: -6948710693243719118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_114
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 217
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807480996824792f0800000000000000
+      internalID: -966230449187174648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_115
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 217
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f653a16c4fb0e7d30800000000000000
+      internalID: 4430992229302678895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_116
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 217
+        width: 72
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3b7bfae2bdeb8b0800000000000000
+      internalID: -5134425531592756255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_117
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 217
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aab494e5b050bb00800000000000000
+      internalID: 842261872472537766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_118
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 217
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5634c34dee23895b0800000000000000
+      internalID: -5361479355040251035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_119
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 247
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05c899649e0e4630800000000000000
+      internalID: 3913081156821107979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_120
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 217
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de7d500aba528450800000000000000
+      internalID: 6089529401074876121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_121
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 247
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1830cc1d58a3680800000000000000
+      internalID: -8774553787860549183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_122
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 145
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace960050a20247f0800000000000000
+      internalID: -629938110317814070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_123
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 145
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d13976ed65f34930800000000000000
+      internalID: 4126411535968448976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_124
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 145
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdb201837cd3bdd0800000000000000
+      internalID: -2471389381852480072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_125
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 145
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128fe67df17739bd0800000000000000
+      internalID: -2624623179184801759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_126
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 145
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cb9bee0672cbc80800000000000000
+      internalID: -8305720315502543821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_127
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 175
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e1d74864c058550800000000000000
+      internalID: 6162345162136428125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_128
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 145
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b96295ccb00dc300800000000000000
+      internalID: 273875963108026802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_129
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 145
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac509f76f4b23e5f0800000000000000
+      internalID: -728691094657104438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_130
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 145
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cff95179e537470800000000000000
+      internalID: 8391154533717244988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_131
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 145
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6475f64269760d0800000000000000
+      internalID: -3429607507988363600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_132
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 109
+        width: 50
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc67380966c96680800000000000000
+      internalID: -8761253445660873477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_133
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 69
+        width: 50
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca47a380c62ca77c0800000000000000
+      internalID: -4072729143752887124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_134
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 73
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5850dbe858aaa2610800000000000000
+      internalID: 1597276508458386821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_135
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aead260a6ec7bcf80800000000000000
+      internalID: -8085231376038438166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_136
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c220a342d21d92720800000000000000
+      internalID: 2822016633335841324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_137
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca027f09495580200800000000000000
+      internalID: 146461084465176748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_138
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 145
+        width: 72
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f23f08109dd5ad0800000000000000
+      internalID: -2711772800125554835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_139
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef9249d74efa72f0800000000000000
+      internalID: -974186784831135774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_140
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350fc32a667874420800000000000000
+      internalID: 2614206983590178899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_141
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f055fcc6de4b8e0800000000000000
+      internalID: -1678455709511643379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_142
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5783ecc3a8d412320800000000000000
+      internalID: 2531389721679902837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_143
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23680eb1d8e18ce0800000000000000
+      internalID: -1404585621228854481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_144
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 73
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f38040b08691c5c0800000000000000
+      internalID: -4196907898275593225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_145
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcf64c2f18d94ca0800000000000000
+      internalID: -6032052597487633185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_146
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 31
+        width: 72
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800222fb849b5d920800000000000000
+      internalID: 3014519247689883656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_147
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbedc4c5a31dfd940800000000000000
+      internalID: 5323203333162065595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_148
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06c00c0b4ef81660800000000000000
+      internalID: 7356909589587084811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_149
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff38a79e17dccbf0800000000000000
+      internalID: -302630548547289094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_150
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1
+        width: 7
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3765d4087ae3d00800000000000000
+      internalID: 954384340544287720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_151
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 73
+        width: 72
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8776c6d2295705780800000000000000
+      internalID: -8696321609764673672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_152
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82723e4acb2a59750800000000000000
+      internalID: 6311129383933519656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_153
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5a0cd9c816a8460800000000000000
+      internalID: 7244710207148828078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_154
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed25d70724eb96620800000000000000
+      internalID: 2767952638560260830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_155
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b84cce7f2e7bbea0800000000000000
+      internalID: -5855948148009318223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_156
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1
+        width: 50
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1462c4119fda65730800000000000000
+      internalID: 3987565805331818049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_157
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 45
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7ab2b1dbfc3e020800000000000000
+      internalID: 2369966240038627274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_158
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 43
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdd0470577004090800000000000000
+      internalID: -8052427934524187142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_159
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 45
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0390fbac3c28ab20800000000000000
+      internalID: 3145812978812621579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_160
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 49
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8340482933e77aae0800000000000000
+      internalID: -1538121987757177800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_161
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 29
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aca1b1bf91f68d30800000000000000
+      internalID: 4433496551376137381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_162
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 1
+        width: 72
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14caf3b989f13e10800000000000000
+      internalID: 2175794464822051868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_163
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 25
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d607772948fd35170800000000000000
+      internalID: 8166116309838819437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_164
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 5
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cc7c69a85003e20800000000000000
+      internalID: 3328166217420098707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_165
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 17
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a9242f5c520ec30800000000000000
+      internalID: 4386547569162099210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_166
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 25
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db46c0a88c9640400800000000000000
+      internalID: 289472586088998077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_167
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 5
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1953d99f651b62e90800000000000000
+      internalID: -7050753179488799343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LuckyMap (1)_168
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 3
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da91be242797ab30800000000000000
+      internalID: 4298570551006436053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LuckyMap (1)_0: 5374377087141318350
+      LuckyMap (1)_1: -6780834150322619823
+      LuckyMap (1)_10: 3167272820765440679
+      LuckyMap (1)_100: -805948369796873013
+      LuckyMap (1)_101: 8204628716863267377
+      LuckyMap (1)_102: 89821345276339003
+      LuckyMap (1)_103: 3002236455550382788
+      LuckyMap (1)_104: -8413863139877492135
+      LuckyMap (1)_105: -8160692319108574546
+      LuckyMap (1)_106: -6553513318182430464
+      LuckyMap (1)_107: 6852878173296631735
+      LuckyMap (1)_108: -6694103323072071113
+      LuckyMap (1)_109: -4426353648576808273
+      LuckyMap (1)_11: -954166088909703476
+      LuckyMap (1)_110: -8997202847201823902
+      LuckyMap (1)_111: 3293015505373038092
+      LuckyMap (1)_112: -4074629754124140285
+      LuckyMap (1)_113: -6948710693243719118
+      LuckyMap (1)_114: -966230449187174648
+      LuckyMap (1)_115: 4430992229302678895
+      LuckyMap (1)_116: -5134425531592756255
+      LuckyMap (1)_117: 842261872472537766
+      LuckyMap (1)_118: -5361479355040251035
+      LuckyMap (1)_119: 3913081156821107979
+      LuckyMap (1)_12: -6449894587442876475
+      LuckyMap (1)_120: 6089529401074876121
+      LuckyMap (1)_121: -8774553787860549183
+      LuckyMap (1)_122: -629938110317814070
+      LuckyMap (1)_123: 4126411535968448976
+      LuckyMap (1)_124: -2471389381852480072
+      LuckyMap (1)_125: -2624623179184801759
+      LuckyMap (1)_126: -8305720315502543821
+      LuckyMap (1)_127: 6162345162136428125
+      LuckyMap (1)_128: 273875963108026802
+      LuckyMap (1)_129: -728691094657104438
+      LuckyMap (1)_13: -831797095674954225
+      LuckyMap (1)_130: 8391154533717244988
+      LuckyMap (1)_131: -3429607507988363600
+      LuckyMap (1)_132: -8761253445660873477
+      LuckyMap (1)_133: -4072729143752887124
+      LuckyMap (1)_134: 1597276508458386821
+      LuckyMap (1)_135: -8085231376038438166
+      LuckyMap (1)_136: 2822016633335841324
+      LuckyMap (1)_137: 146461084465176748
+      LuckyMap (1)_138: -2711772800125554835
+      LuckyMap (1)_139: -974186784831135774
+      LuckyMap (1)_14: 1468842778300819036
+      LuckyMap (1)_140: 2614206983590178899
+      LuckyMap (1)_141: -1678455709511643379
+      LuckyMap (1)_142: 2531389721679902837
+      LuckyMap (1)_143: -1404585621228854481
+      LuckyMap (1)_144: -4196907898275593225
+      LuckyMap (1)_145: -6032052597487633185
+      LuckyMap (1)_146: 3014519247689883656
+      LuckyMap (1)_147: 5323203333162065595
+      LuckyMap (1)_148: 7356909589587084811
+      LuckyMap (1)_149: -302630548547289094
+      LuckyMap (1)_15: -7066888969373857856
+      LuckyMap (1)_150: 954384340544287720
+      LuckyMap (1)_151: -8696321609764673672
+      LuckyMap (1)_152: 6311129383933519656
+      LuckyMap (1)_153: 7244710207148828078
+      LuckyMap (1)_154: 2767952638560260830
+      LuckyMap (1)_155: -5855948148009318223
+      LuckyMap (1)_156: 3987565805331818049
+      LuckyMap (1)_157: 2369966240038627274
+      LuckyMap (1)_158: -8052427934524187142
+      LuckyMap (1)_159: 3145812978812621579
+      LuckyMap (1)_16: -5155049686934658615
+      LuckyMap (1)_160: -1538121987757177800
+      LuckyMap (1)_161: 4433496551376137381
+      LuckyMap (1)_162: 2175794464822051868
+      LuckyMap (1)_163: 8166116309838819437
+      LuckyMap (1)_164: 3328166217420098707
+      LuckyMap (1)_165: 4386547569162099210
+      LuckyMap (1)_166: 289472586088998077
+      LuckyMap (1)_167: -7050753179488799343
+      LuckyMap (1)_168: 4298570551006436053
+      LuckyMap (1)_17: 6463559783825318924
+      LuckyMap (1)_18: -3151391776606006059
+      LuckyMap (1)_19: -6656159020142318356
+      LuckyMap (1)_2: 2907319835109967183
+      LuckyMap (1)_20: 600618638134292984
+      LuckyMap (1)_21: -1708159290992094802
+      LuckyMap (1)_22: -3839685658265624109
+      LuckyMap (1)_23: -9168893293250654055
+      LuckyMap (1)_24: 3420287322565864009
+      LuckyMap (1)_25: -1944346725623306790
+      LuckyMap (1)_26: -4955193838905667729
+      LuckyMap (1)_27: -5814769334567629245
+      LuckyMap (1)_28: 8154653883319545787
+      LuckyMap (1)_29: 1755463208838425142
+      LuckyMap (1)_3: -408423884477571824
+      LuckyMap (1)_30: 7666762399549794243
+      LuckyMap (1)_31: 4169071913603351056
+      LuckyMap (1)_32: 1454703417797928463
+      LuckyMap (1)_33: -5689124456512509027
+      LuckyMap (1)_34: 1061551527355175507
+      LuckyMap (1)_35: -6552333281303022966
+      LuckyMap (1)_36: -960233868607531051
+      LuckyMap (1)_37: 3007525726039223058
+      LuckyMap (1)_38: 7751542070077022698
+      LuckyMap (1)_39: -592013144092509271
+      LuckyMap (1)_4: 4800829699239283189
+      LuckyMap (1)_40: -8418035553272781770
+      LuckyMap (1)_41: 6110979833439285048
+      LuckyMap (1)_42: 8155410917435978901
+      LuckyMap (1)_43: -6002467012672378792
+      LuckyMap (1)_44: -4635381645584497684
+      LuckyMap (1)_45: -5062335129881785404
+      LuckyMap (1)_46: -5731776650935392500
+      LuckyMap (1)_47: -3087765405776997150
+      LuckyMap (1)_48: 3307801552715624168
+      LuckyMap (1)_49: 7605280946783012414
+      LuckyMap (1)_5: 7575702414516387745
+      LuckyMap (1)_50: 8727174541996709188
+      LuckyMap (1)_51: -3842523981923744643
+      LuckyMap (1)_52: -3920809722664364315
+      LuckyMap (1)_53: 2890335801944691599
+      LuckyMap (1)_54: 2132421340005645000
+      LuckyMap (1)_55: 2782178466194278651
+      LuckyMap (1)_56: 6036140513147377720
+      LuckyMap (1)_57: 8606003423248244961
+      LuckyMap (1)_58: 7892110446952275932
+      LuckyMap (1)_59: 9168827343111415148
+      LuckyMap (1)_6: 3139256893592732377
+      LuckyMap (1)_60: 571594586765754495
+      LuckyMap (1)_61: 3823340220512532909
+      LuckyMap (1)_62: -6226748707643447867
+      LuckyMap (1)_63: -4059735236415694198
+      LuckyMap (1)_64: -4746465590298938172
+      LuckyMap (1)_65: 8565019567705942263
+      LuckyMap (1)_66: 4758550698297968998
+      LuckyMap (1)_67: -4312398691063590808
+      LuckyMap (1)_68: -7656373568211558829
+      LuckyMap (1)_69: 25212639200556947
+      LuckyMap (1)_7: -849342841330201271
+      LuckyMap (1)_70: -5938629271996236565
+      LuckyMap (1)_71: -9170986072645093373
+      LuckyMap (1)_72: -5586175619761960200
+      LuckyMap (1)_73: -629509142999125881
+      LuckyMap (1)_74: -5710838313106591766
+      LuckyMap (1)_75: -4379540559458242621
+      LuckyMap (1)_76: -1650571138944738778
+      LuckyMap (1)_77: -4463605494363081479
+      LuckyMap (1)_78: 4501239904964602480
+      LuckyMap (1)_79: 3511656757577144930
+      LuckyMap (1)_8: 6218402085925495720
+      LuckyMap (1)_80: 7654059383123962284
+      LuckyMap (1)_81: 4485429606154873215
+      LuckyMap (1)_82: 2067343449019483323
+      LuckyMap (1)_83: -3846401441499703962
+      LuckyMap (1)_84: 2235584534949948464
+      LuckyMap (1)_85: -2078393989233437804
+      LuckyMap (1)_86: -625371297047824714
+      LuckyMap (1)_87: 7920323917231867349
+      LuckyMap (1)_88: -7786492142537059634
+      LuckyMap (1)_89: 2086584292517624552
+      LuckyMap (1)_9: -4029356035919609677
+      LuckyMap (1)_90: -1477990211141855718
+      LuckyMap (1)_91: -5149253964929302754
+      LuckyMap (1)_92: 1779695146085688905
+      LuckyMap (1)_93: -3846605083668150025
+      LuckyMap (1)_94: -152875857014406368
+      LuckyMap (1)_95: -3413209588413504315
+      LuckyMap (1)_96: -3403954274463436908
+      LuckyMap (1)_97: -2307006616753814220
+      LuckyMap (1)_98: 968647788535726262
+      LuckyMap (1)_99: -968759866847927494
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

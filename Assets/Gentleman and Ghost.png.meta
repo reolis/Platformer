@@ -1,0 +1,2535 @@
+fileFormatVersion: 2
+guid: 3839fc2fcf6367540af87f952895bd56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5864701281390300549
+    second: Gentleman and Ghost_0
+  - first:
+      213: -6813681217575290695
+    second: Gentleman and Ghost_1
+  - first:
+      213: -6011244849215290927
+    second: Gentleman and Ghost_2
+  - first:
+      213: 8886611466383897595
+    second: Gentleman and Ghost_3
+  - first:
+      213: 4074114829766737231
+    second: Gentleman and Ghost_4
+  - first:
+      213: -2322878880559321993
+    second: Gentleman and Ghost_5
+  - first:
+      213: 900400636990866602
+    second: Gentleman and Ghost_6
+  - first:
+      213: 3645661248274131916
+    second: Gentleman and Ghost_7
+  - first:
+      213: -8804258637244174955
+    second: Gentleman and Ghost_8
+  - first:
+      213: 9203786832644535748
+    second: Gentleman and Ghost_9
+  - first:
+      213: 7249817015246002989
+    second: Gentleman and Ghost_10
+  - first:
+      213: 7180840607200176064
+    second: Gentleman and Ghost_11
+  - first:
+      213: -2108853633426321056
+    second: Gentleman and Ghost_12
+  - first:
+      213: -7348587977162488875
+    second: Gentleman and Ghost_13
+  - first:
+      213: 6690689332495129189
+    second: Gentleman and Ghost_14
+  - first:
+      213: -217286752749851009
+    second: Gentleman and Ghost_15
+  - first:
+      213: -7953837283194255386
+    second: Gentleman and Ghost_16
+  - first:
+      213: -2464622893561572747
+    second: Gentleman and Ghost_17
+  - first:
+      213: -7748731902775128547
+    second: Gentleman and Ghost_18
+  - first:
+      213: 2697102068813987984
+    second: Gentleman and Ghost_19
+  - first:
+      213: 4000894016251694816
+    second: Gentleman and Ghost_20
+  - first:
+      213: -7137836188022310730
+    second: Gentleman and Ghost_21
+  - first:
+      213: 21897802863408418
+    second: Gentleman and Ghost_22
+  - first:
+      213: -8181907828790202592
+    second: Gentleman and Ghost_23
+  - first:
+      213: 2311093196674640075
+    second: Gentleman and Ghost_24
+  - first:
+      213: 3004324000132977553
+    second: Gentleman and Ghost_25
+  - first:
+      213: -8888289281193592344
+    second: Gentleman and Ghost_26
+  - first:
+      213: -4444499518642979922
+    second: Gentleman and Ghost_27
+  - first:
+      213: 1130568053351415314
+    second: Gentleman and Ghost_28
+  - first:
+      213: 6909183895344942355
+    second: Gentleman and Ghost_29
+  - first:
+      213: 3374419979773261466
+    second: Gentleman and Ghost_30
+  - first:
+      213: -7468423359344608102
+    second: Gentleman and Ghost_31
+  - first:
+      213: 5596008180919447749
+    second: Gentleman and Ghost_32
+  - first:
+      213: 2781988510524769431
+    second: Gentleman and Ghost_33
+  - first:
+      213: -4375507912198269755
+    second: Gentleman and Ghost_34
+  - first:
+      213: -3215745149388204112
+    second: Gentleman and Ghost_35
+  - first:
+      213: 4537136482263196143
+    second: Gentleman and Ghost_36
+  - first:
+      213: 7213394431940178848
+    second: Gentleman and Ghost_37
+  - first:
+      213: -1915201435461599449
+    second: Gentleman and Ghost_38
+  - first:
+      213: -6200860340800846105
+    second: Gentleman and Ghost_39
+  - first:
+      213: 8030563427717346583
+    second: Gentleman and Ghost_40
+  - first:
+      213: -5310234642291416860
+    second: Gentleman and Ghost_41
+  - first:
+      213: -2912739103272880037
+    second: Gentleman and Ghost_42
+  - first:
+      213: 5339691356020403186
+    second: Gentleman and Ghost_43
+  - first:
+      213: 5989595642910477993
+    second: Gentleman and Ghost_44
+  - first:
+      213: -942487661587465140
+    second: Gentleman and Ghost_45
+  - first:
+      213: 7009174680031369194
+    second: Gentleman and Ghost_46
+  - first:
+      213: 7350795981360819991
+    second: Gentleman and Ghost_47
+  - first:
+      213: 9157483770219364579
+    second: Gentleman and Ghost_48
+  - first:
+      213: 2588469709593105370
+    second: Gentleman and Ghost_49
+  - first:
+      213: -7695320346637543352
+    second: Gentleman and Ghost_50
+  - first:
+      213: 4202231143904319587
+    second: Gentleman and Ghost_51
+  - first:
+      213: -6414524775495663699
+    second: Gentleman and Ghost_52
+  - first:
+      213: 282074419842536435
+    second: Gentleman and Ghost_53
+  - first:
+      213: 3883534051164939653
+    second: Gentleman and Ghost_54
+  - first:
+      213: 624743392148039847
+    second: Gentleman and Ghost_55
+  - first:
+      213: 5290110901737679813
+    second: Gentleman and Ghost_56
+  - first:
+      213: -7210831652037925131
+    second: Gentleman and Ghost_57
+  - first:
+      213: 1335354296049258502
+    second: Gentleman and Ghost_58
+  - first:
+      213: 7505667307749065042
+    second: Gentleman and Ghost_59
+  - first:
+      213: 1381617381893095939
+    second: Gentleman and Ghost_60
+  - first:
+      213: 3568188128578137961
+    second: Gentleman and Ghost_61
+  - first:
+      213: 6964231978692178330
+    second: Gentleman and Ghost_62
+  - first:
+      213: 8682420200016099238
+    second: Gentleman and Ghost_63
+  - first:
+      213: -6688488864976911460
+    second: Gentleman and Ghost_64
+  - first:
+      213: 146159365510571011
+    second: Gentleman and Ghost_65
+  - first:
+      213: 3183230718997316677
+    second: Gentleman and Ghost_66
+  - first:
+      213: 1427347482504592637
+    second: Gentleman and Ghost_67
+  - first:
+      213: -1061341149429930303
+    second: Gentleman and Ghost_68
+  - first:
+      213: -5328244216012841554
+    second: Gentleman and Ghost_69
+  - first:
+      213: -5707788393720687562
+    second: Gentleman and Ghost_70
+  - first:
+      213: -6587551035104292400
+    second: Gentleman and Ghost_71
+  - first:
+      213: -1042147408662350955
+    second: Gentleman and Ghost_72
+  - first:
+      213: 3599059272803995312
+    second: Gentleman and Ghost_73
+  - first:
+      213: 8827026677660957390
+    second: Gentleman and Ghost_74
+  - first:
+      213: -1915981217522345205
+    second: Gentleman and Ghost_75
+  - first:
+      213: 2147161642086797207
+    second: Gentleman and Ghost_76
+  - first:
+      213: -8297158007379939622
+    second: Gentleman and Ghost_77
+  - first:
+      213: -3896844575395384799
+    second: Gentleman and Ghost_78
+  - first:
+      213: 1056997245623508484
+    second: Gentleman and Ghost_79
+  - first:
+      213: 807185416436516626
+    second: Gentleman and Ghost_80
+  - first:
+      213: 1723930466499455723
+    second: Gentleman and Ghost_81
+  - first:
+      213: -9111358692446815093
+    second: Gentleman and Ghost_82
+  - first:
+      213: 6541586875984017210
+    second: Gentleman and Ghost_83
+  - first:
+      213: -6627588604299474529
+    second: Gentleman and Ghost_84
+  - first:
+      213: -3956235704072961928
+    second: Gentleman and Ghost_85
+  - first:
+      213: -2400465329163549416
+    second: Gentleman and Ghost_86
+  - first:
+      213: -7883843730777586383
+    second: Gentleman and Ghost_87
+  - first:
+      213: 6700959032702879298
+    second: Gentleman and Ghost_88
+  - first:
+      213: 6225201216413976452
+    second: Gentleman and Ghost_89
+  - first:
+      213: -2624774182689928746
+    second: Gentleman and Ghost_90
+  - first:
+      213: -1889792173589701835
+    second: Gentleman and Ghost_91
+  - first:
+      213: -2813719315650474216
+    second: Gentleman and Ghost_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gentleman and Ghost_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 475
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d0c0f2eba936150800000000000000
+      internalID: 5864701281390300549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_1
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 476
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b87ca57801f071a0800000000000000
+      internalID: -6813681217575290695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_2
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 477
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d140a898a4c39ca0800000000000000
+      internalID: -6011244849215290927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_3
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 478
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3b9be9b06935b70800000000000000
+      internalID: 8886611466383897595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 476
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4db5622ad92a8830800000000000000
+      internalID: 4074114829766737231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 453
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c210c17f973cfd0800000000000000
+      internalID: -2322878880559321993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_6
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 453
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4406bdb9dde7c00800000000000000
+      internalID: 900400636990866602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_7
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 434
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb69caf69df79230800000000000000
+      internalID: 3645661248274131916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_8
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 436
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d65689a6df0d580800000000000000
+      internalID: -8804258637244174955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_9
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 436
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5f13c4c5b6abf70800000000000000
+      internalID: 9203786832644535748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_10
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 435
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b12580a268c9460800000000000000
+      internalID: 7249817015246002989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 403
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7eddc8c7877a360800000000000000
+      internalID: 7180840607200176064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_12
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 403
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06115582bc8dbb2e0800000000000000
+      internalID: -2108853633426321056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_13
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 403
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d306845b22940a90800000000000000
+      internalID: -7348587977162488875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_14
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 403
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a1ed5cf7a1adc50800000000000000
+      internalID: 6690689332495129189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_15
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 446
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e62ff79da0cfcf0800000000000000
+      internalID: -217286752749851009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_16
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 386
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7c2f5d12b4e9190800000000000000
+      internalID: -7953837283194255386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 380
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57297f35986ebcdd0800000000000000
+      internalID: -2464622893561572747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_18
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 376
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e0a539369f67490800000000000000
+      internalID: -7748731902775128547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_19
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 376
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09001aeaa080e6520800000000000000
+      internalID: 2697102068813987984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_20
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 353
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee0baef8e7068730800000000000000
+      internalID: 4000894016251694816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_21
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 353
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8700c0ecf41fc90800000000000000
+      internalID: -7137836188022310730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_22
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 353
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225f8098febcd4000800000000000000
+      internalID: 21897802863408418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_23
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 353
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fe8f7ed26047e80800000000000000
+      internalID: -8181907828790202592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_24
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 352
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc82d968407a21020800000000000000
+      internalID: 2311093196674640075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_25
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 344
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1935b12b2c081b920800000000000000
+      internalID: 3004324000132977553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_26
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 343
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e93b8dadf376a480800000000000000
+      internalID: -8888289281193592344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_27
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 320
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabf3ea5c37f152c0800000000000000
+      internalID: -4444499518642979922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 334
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e7a6e87a590bf00800000000000000
+      internalID: 1130568053351415314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_29
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 340
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d82e9752a52ef50800000000000000
+      internalID: 6909183895344942355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_30
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 334
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96bd59d71954de20800000000000000
+      internalID: 3374419979773261466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_31
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 333
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cf80a2684da5890800000000000000
+      internalID: -7468423359344608102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_32
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 303
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c032e7aac309ad40800000000000000
+      internalID: 5596008180919447749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_33
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 303
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7940c0b8fcb9b9620800000000000000
+      internalID: 2781988510524769431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_34
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 308
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4d28d7cb21743c0800000000000000
+      internalID: -4375507912198269755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_35
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 338
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7d78a03d06f53d0800000000000000
+      internalID: -3215745149388204112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_36
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe163c2879527fe30800000000000000
+      internalID: 4537136482263196143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_37
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 333
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3339484002b1460800000000000000
+      internalID: 7213394431940178848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_38
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 318
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f3efd0176db65e0800000000000000
+      internalID: -1915201435461599449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_39
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 313
+        width: 43
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e602c4af5e12f9a0800000000000000
+      internalID: -6200860340800846105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_40
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 317
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715f557c3ea427f60800000000000000
+      internalID: 8030563427717346583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_41
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 312
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e02f384ab14e46b0800000000000000
+      internalID: -5310234642291416860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_42
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 303
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58b70ac73fd397d0800000000000000
+      internalID: -2912739103272880037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_43
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 269
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbe1d55ff46a1a40800000000000000
+      internalID: 5339691356020403186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_44
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 269
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae08e3c0815f1350800000000000000
+      internalID: 5989595642910477993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_45
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 268
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cf3ed177c9be2f0800000000000000
+      internalID: -942487661587465140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_46
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 271
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae79eeb3c37954160800000000000000
+      internalID: 7009174680031369194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_47
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 242
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f6165bff5430660800000000000000
+      internalID: 7350795981360819991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_48
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 242
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0845878fae51f70800000000000000
+      internalID: 9157483770219364579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_49
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 226
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3d7209c771ce320800000000000000
+      internalID: 2588469709593105370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_50
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 227
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84855d19aeab43590800000000000000
+      internalID: -7695320346637543352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_51
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 228
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368108406f2515a30800000000000000
+      internalID: 4202231143904319587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_52
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 229
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf73a9c3b70bf6a0800000000000000
+      internalID: -6414524775495663699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_53
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 227
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f350fab0312ae300800000000000000
+      internalID: 282074419842536435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_54
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 192
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585e1d8c4a515e530800000000000000
+      internalID: 3883534051164939653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_55
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 192
+        width: 23
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8a1cc1ec88ba800800000000000000
+      internalID: 624743392148039847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_56
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 192
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbee7046df3a6940800000000000000
+      internalID: 5290110901737679813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_57
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 192
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6e22d21dafdeb90800000000000000
+      internalID: -7210831652037925131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_58
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 185
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600de4148a1288210800000000000000
+      internalID: 1335354296049258502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_59
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 187
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25145a056ac792860800000000000000
+      internalID: 7505667307749065042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_60
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 187
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3024e3f40bd7c2310800000000000000
+      internalID: 1381617381893095939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_61
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 186
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f6aa7a230c48130800000000000000
+      internalID: 3568188128578137961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_62
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 137
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91fc57261ce5a060800000000000000
+      internalID: 6964231978692178330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_63
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 131
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7b2a4ab272e7870800000000000000
+      internalID: 8682420200016099238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_64
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 127
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9345ee70d6bd23a0800000000000000
+      internalID: -6688488864976911460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_65
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 127
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304aad52b23470200800000000000000
+      internalID: 146159365510571011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_66
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 142
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54442f3397b1d2c20800000000000000
+      internalID: 3183230718997316677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_67
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 142
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcfbb119f4fec310800000000000000
+      internalID: 1427347482504592637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_68
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 142
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c669ba09db5541f0800000000000000
+      internalID: -1061341149429930303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_69
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 142
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead5604ad164e06b0800000000000000
+      internalID: -5328244216012841554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_70
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 103
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6345e2372bcd9c0b0800000000000000
+      internalID: -5707788393720687562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_71
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 92
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d11ad46c315494a0800000000000000
+      internalID: -6587551035104292400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_72
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 92
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593361f047c8981f0800000000000000
+      internalID: -1042147408662350955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_73
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 94
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bece09075d62f130800000000000000
+      internalID: 3599059272803995312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_74
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 101
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecab0e8eef5ef7a70800000000000000
+      internalID: 8827026677660957390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_75
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 92
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b9245eb311965e0800000000000000
+      internalID: -1915981217522345205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_76
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 71
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f8de723204ccd10800000000000000
+      internalID: 2147161642086797207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_77
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 85
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adea4d4a0c29adc80800000000000000
+      internalID: -8297158007379939622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_78
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12276aa4180abe9c0800000000000000
+      internalID: -3896844575395384799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_79
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 85
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e94f905653bae00800000000000000
+      internalID: 1056997245623508484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_80
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 84
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217039e0cd2b33b00800000000000000
+      internalID: 807185416436516626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_81
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea6c2120a1ace710800000000000000
+      internalID: 1723930466499455723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_82
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 84
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c3a831b83fd8180800000000000000
+      internalID: -9111358692446815093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_83
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 69
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37726ada9268ca50800000000000000
+      internalID: 6541586875984017210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_84
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 62
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f998d4367431604a0800000000000000
+      internalID: -6627588604299474529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_85
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 63
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87083039690a819c0800000000000000
+      internalID: -3956235704072961928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_86
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 11
+        width: 50
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815c0975085dfaed0800000000000000
+      internalID: -2400465329163549416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_87
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 43
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135cf42b5e5f69290800000000000000
+      internalID: -7883843730777586383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_88
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 43
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24643beacb69efc50800000000000000
+      internalID: 6700959032702879298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_89
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 20
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4874fa7168b546650800000000000000
+      internalID: 6225201216413976452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_90
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 20
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9862999cde29bd0800000000000000
+      internalID: -2624774182689928746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_91
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 19
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b5fd9d70c16c5e0800000000000000
+      internalID: -1889792173589701835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gentleman and Ghost_92
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 25
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f8ffca039a3f8d0800000000000000
+      internalID: -2813719315650474216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gentleman and Ghost_0: 5864701281390300549
+      Gentleman and Ghost_1: -6813681217575290695
+      Gentleman and Ghost_10: 7249817015246002989
+      Gentleman and Ghost_11: 7180840607200176064
+      Gentleman and Ghost_12: -2108853633426321056
+      Gentleman and Ghost_13: -7348587977162488875
+      Gentleman and Ghost_14: 6690689332495129189
+      Gentleman and Ghost_15: -217286752749851009
+      Gentleman and Ghost_16: -7953837283194255386
+      Gentleman and Ghost_17: -2464622893561572747
+      Gentleman and Ghost_18: -7748731902775128547
+      Gentleman and Ghost_19: 2697102068813987984
+      Gentleman and Ghost_2: -6011244849215290927
+      Gentleman and Ghost_20: 4000894016251694816
+      Gentleman and Ghost_21: -7137836188022310730
+      Gentleman and Ghost_22: 21897802863408418
+      Gentleman and Ghost_23: -8181907828790202592
+      Gentleman and Ghost_24: 2311093196674640075
+      Gentleman and Ghost_25: 3004324000132977553
+      Gentleman and Ghost_26: -8888289281193592344
+      Gentleman and Ghost_27: -4444499518642979922
+      Gentleman and Ghost_28: 1130568053351415314
+      Gentleman and Ghost_29: 6909183895344942355
+      Gentleman and Ghost_3: 8886611466383897595
+      Gentleman and Ghost_30: 3374419979773261466
+      Gentleman and Ghost_31: -7468423359344608102
+      Gentleman and Ghost_32: 5596008180919447749
+      Gentleman and Ghost_33: 2781988510524769431
+      Gentleman and Ghost_34: -4375507912198269755
+      Gentleman and Ghost_35: -3215745149388204112
+      Gentleman and Ghost_36: 4537136482263196143
+      Gentleman and Ghost_37: 7213394431940178848
+      Gentleman and Ghost_38: -1915201435461599449
+      Gentleman and Ghost_39: -6200860340800846105
+      Gentleman and Ghost_4: 4074114829766737231
+      Gentleman and Ghost_40: 8030563427717346583
+      Gentleman and Ghost_41: -5310234642291416860
+      Gentleman and Ghost_42: -2912739103272880037
+      Gentleman and Ghost_43: 5339691356020403186
+      Gentleman and Ghost_44: 5989595642910477993
+      Gentleman and Ghost_45: -942487661587465140
+      Gentleman and Ghost_46: 7009174680031369194
+      Gentleman and Ghost_47: 7350795981360819991
+      Gentleman and Ghost_48: 9157483770219364579
+      Gentleman and Ghost_49: 2588469709593105370
+      Gentleman and Ghost_5: -2322878880559321993
+      Gentleman and Ghost_50: -7695320346637543352
+      Gentleman and Ghost_51: 4202231143904319587
+      Gentleman and Ghost_52: -6414524775495663699
+      Gentleman and Ghost_53: 282074419842536435
+      Gentleman and Ghost_54: 3883534051164939653
+      Gentleman and Ghost_55: 624743392148039847
+      Gentleman and Ghost_56: 5290110901737679813
+      Gentleman and Ghost_57: -7210831652037925131
+      Gentleman and Ghost_58: 1335354296049258502
+      Gentleman and Ghost_59: 7505667307749065042
+      Gentleman and Ghost_6: 900400636990866602
+      Gentleman and Ghost_60: 1381617381893095939
+      Gentleman and Ghost_61: 3568188128578137961
+      Gentleman and Ghost_62: 6964231978692178330
+      Gentleman and Ghost_63: 8682420200016099238
+      Gentleman and Ghost_64: -6688488864976911460
+      Gentleman and Ghost_65: 146159365510571011
+      Gentleman and Ghost_66: 3183230718997316677
+      Gentleman and Ghost_67: 1427347482504592637
+      Gentleman and Ghost_68: -1061341149429930303
+      Gentleman and Ghost_69: -5328244216012841554
+      Gentleman and Ghost_7: 3645661248274131916
+      Gentleman and Ghost_70: -5707788393720687562
+      Gentleman and Ghost_71: -6587551035104292400
+      Gentleman and Ghost_72: -1042147408662350955
+      Gentleman and Ghost_73: 3599059272803995312
+      Gentleman and Ghost_74: 8827026677660957390
+      Gentleman and Ghost_75: -1915981217522345205
+      Gentleman and Ghost_76: 2147161642086797207
+      Gentleman and Ghost_77: -8297158007379939622
+      Gentleman and Ghost_78: -3896844575395384799
+      Gentleman and Ghost_79: 1056997245623508484
+      Gentleman and Ghost_8: -8804258637244174955
+      Gentleman and Ghost_80: 807185416436516626
+      Gentleman and Ghost_81: 1723930466499455723
+      Gentleman and Ghost_82: -9111358692446815093
+      Gentleman and Ghost_83: 6541586875984017210
+      Gentleman and Ghost_84: -6627588604299474529
+      Gentleman and Ghost_85: -3956235704072961928
+      Gentleman and Ghost_86: -2400465329163549416
+      Gentleman and Ghost_87: -7883843730777586383
+      Gentleman and Ghost_88: 6700959032702879298
+      Gentleman and Ghost_89: 6225201216413976452
+      Gentleman and Ghost_9: 9203786832644535748
+      Gentleman and Ghost_90: -2624774182689928746
+      Gentleman and Ghost_91: -1889792173589701835
+      Gentleman and Ghost_92: -2813719315650474216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
